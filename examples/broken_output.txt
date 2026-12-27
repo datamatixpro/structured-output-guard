@@ -1,0 +1,14 @@
+Sure! Here is the extracted invoice JSON you asked for:
+
+```json
+{
+  'invoice_id': 'INV-9021',
+  'currency': 'USD',
+  'total_usd': 1450.50,
+  'approved': True,
+  'line_items': [
+    {'sku': 'DMX-01', 'qty': 2,},
+  ],
+```
+
+Hope that helps!
